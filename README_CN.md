@@ -265,7 +265,7 @@ colcon build --packages-select openarmx_description
 
 | 联系方式 | 信息 |
 |---------|------|
-| 📧 邮箱 | openarmrobot@gmail.com |
+| 📧 邮箱 | wangxunyue1@163.com |
 | 📱 电话/微信 | +86-17746530375 |
 | 🌐 官网 | <https://openarmx.com/> |
 | 📍 地址 | 天津经济技术开发区西区新业八街11号华诚机械厂 |
